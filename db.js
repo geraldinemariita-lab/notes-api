@@ -1,7 +1,7 @@
 const { DatabaseSync } = require("node:sqlite");
 
 // Opens the database file, or creates it the first time
-const db = new DatabaseSync("notes.db");
+const db = new DatabaseSync(process.env.DB_FILE || "notes.db");
 
 // Creates the notes table if it doesn't exist yet
 db.exec(`

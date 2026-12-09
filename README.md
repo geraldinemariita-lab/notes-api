@@ -22,6 +22,13 @@ npm run dev
 ```
 
 The API runs at http://localhost:3000.
+## Run the tests
+
+```bash
+npm test
+```
+
+The tests use Node's built-in test runner and Supertest. They run against a temporary in-memory database, so your real notes are never touched. They cover creating, reading, updating and deleting notes, plus validation errors and missing notes (400 and 404).
 
 ## Endpoints
 
